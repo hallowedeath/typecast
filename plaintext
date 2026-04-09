@@ -1,0 +1,16 @@
+typescript-crud-api/
+├── src/
+│   ├── _helpers/
+│   │   ├── db.ts
+│   │   └── role.ts
+│   ├── _middleware/
+│   │   ├── error-handler.ts
+│   │   └── validate-request.ts
+│   ├── users/
+│   │   ├── user.model.ts
+│   │   ├── user.service.ts
+│   │   └── users.controller.ts
+│   └── server.ts
+├── config.json
+├── package.json
+└── tsconfig.json
